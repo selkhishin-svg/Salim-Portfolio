@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     template: "%s | Salim El Khishin",
   },
   description:
-    "Meet Salim El Khishin, a UC San Diego graduate who sourced leads behind $825K+ in closed sales. Explore outbound sales, recruiting and business strategy projects.",
+    "Meet Salim El Khishin, a UC San Diego graduate whose leads generated $825K+ in closed revenue in 7 months. Explore outbound sales, recruiting and business strategy projects.",
   icons: { icon: "/mark.svg" },
 };
 
