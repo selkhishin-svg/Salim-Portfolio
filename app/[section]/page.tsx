@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { pageMetadata } from "../seo";
 import { Work } from "../../components/Interactive";
 import { About, Experience, Contact } from "../../components/Sections";
 
@@ -15,7 +16,8 @@ export function generateStaticParams() {
 }
 export async function generateMetadata({ params }: Props) {
   const { section } = await params;
-  return { title: section[0].toUpperCase() + section.slice(1) };
+  if (!Object.hasOwn(sections, section)) notFound();
+  return pageMetadata(section);
 }
 export default async function Page({ params }: Props) {
   const { section } = await params;

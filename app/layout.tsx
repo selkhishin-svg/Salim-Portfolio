@@ -4,14 +4,11 @@ import "@fontsource-variable/manrope/index.css";
 import "./globals.css";
 import { Header } from "../components/Interactive";
 import { linkedin } from "../components/content";
+import { origin, portrait } from "./seo";
 
 export const metadata: Metadata = {
-  title: {
-    default: "Salim El Khishin | Sales & Business Development",
-    template: "%s | Salim El Khishin",
-  },
-  description:
-    "Explore Salim El Khishin’s work in sales, recruiting, and business strategy, including $825K+ in qualified pipeline generated over 7 months.",
+  metadataBase: new URL(origin),
+  authors: [{ name: "Salim El Khishin", url: origin + "/" }],
   icons: { icon: "/mark.svg" },
 };
 
@@ -32,7 +29,17 @@ export default function Layout({ children }: { children: React.ReactNode }) {
               "@context": "https://schema.org",
               "@type": "Person",
               name: "Salim El Khishin",
+              "@id": origin + "/#person",
+              url: origin + "/",
+              image: portrait,
               sameAs: [linkedin],
+              knowsAbout: [
+                "Outbound sales",
+                "Lead qualification",
+                "Business development",
+                "Market analysis",
+                "Project management",
+              ],
               alumniOf: {
                 "@type": "CollegeOrUniversity",
                 name: "University of California San Diego",
