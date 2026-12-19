@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     template: "%s | Salim El Khishin",
   },
   description:
-    "Meet Salim El Khishin, a UC San Diego graduate who generated $825K+ in qualified pipeline in 7 months. Explore outbound sales, recruiting and business strategy projects.",
+    "Explore Salim El Khishin’s work in sales, recruiting, and business strategy, including $825K+ in qualified pipeline generated over 7 months.",
   icons: { icon: "/mark.svg" },
 };
 

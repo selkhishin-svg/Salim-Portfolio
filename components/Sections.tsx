@@ -78,7 +78,7 @@ export function About() {
               to feeling good about their decision.
             </p>
             <p>
-              Outside work, I climb, lift weights, play soccer and travel. I’m
+              Outside of work, I climb, lift weights, play soccer, and travel. I’m
               happiest when I’m learning something new.
             </p>
           </div>
@@ -150,7 +150,7 @@ export function Contact() {
           <h2 className="title">Let’s talk.</h2>
           <p>
             I’m interested in sales teams with a product I can believe in,
-            ambitious targets and room to grow. What are you building?
+            ambitious targets, and room to grow. What are you building?
           </p>
         </div>
         <div className="contact-links">
