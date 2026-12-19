@@ -1,24 +1,26 @@
 @import "tailwindcss";
 
 :root {
-  --ink: #101621;
-  --copy: #505969;
-  --blue: #2f55ed;
-  --brand: #2c50e7;
-  --line: #e1e5ed;
+  --ink: #101c18;
+  --copy: #4d5b55;
+  --accent: #087348;
+  --brand: #087348;
+  --portrait: #cce6d7;
+  --line: #dce6df;
   --paper: white;
-  --wash: #f6f8fd;
+  --wash: #f3f8f5;
   --headline: "Manrope Variable", Arial, sans-serif;
   --bar: 84px;
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --ink: #f6f8fe;
-  --copy: #c1c8d7;
-  --blue: #8daaff;
-  --line: #30394a;
-  --paper: #0f1420;
-  --wash: #161e2d;
+  --ink: #f2f9f6;
+  --copy: #becfc6;
+  --accent: #70dca4;
+  --portrait: #21573f;
+  --line: #30463b;
+  --paper: #0e1914;
+  --wash: #14241c;
 }
 html {
   scroll-behavior: smooth;
@@ -41,7 +43,7 @@ a {
 }
 a:focus-visible,
 button:focus-visible {
-  outline: 3px solid var(--blue);
+  outline: 3px solid var(--accent);
   outline-offset: 5px;
 }
 button svg,
@@ -103,7 +105,7 @@ nav a {
 nav a[aria-current],
 nav a:hover,
 footer a:hover {
-  color: var(--blue);
+  color: var(--accent);
 }
 nav a[aria-current]:after {
   content: "";
@@ -114,7 +116,7 @@ nav a[aria-current]:after {
   left: 0;
   right: 0;
   border-radius: 2px;
-  background: var(--blue);
+  background: var(--accent);
 }
 .utilities {
   gap: 20px;
@@ -133,7 +135,7 @@ nav a[aria-current]:after {
 }
 .round:hover {
   background: var(--wash);
-  color: var(--blue);
+  color: var(--accent);
 }
 .button {
   display: inline-flex;
@@ -162,18 +164,16 @@ nav a[aria-current]:after {
   background: var(--brand);
   color: white;
 }
-.primary {
-  box-shadow: 0 5px 13px #3354e524;
-}
+
 .primary:hover {
-  background: #1d3dcc;
+  background: #065839;
 }
 .secondary {
   border: 1px solid color-mix(in srgb, var(--copy) 35%, var(--paper));
 }
 .secondary:hover {
-  color: var(--blue);
-  border-color: var(--blue);
+  color: var(--accent);
+  border-color: var(--accent);
 }
 .hamburger {
   display: none;
@@ -196,7 +196,7 @@ nav a[aria-current]:after {
   font-weight: 680;
   font-size: 0.79rem;
   letter-spacing: 0.145em;
-  color: var(--blue);
+  color: var(--accent);
 }
 .kicker:before {
   content: "";
@@ -219,24 +219,7 @@ h3,
   margin: 25px 0 30px;
 }
 .hero h1 span {
-  position: relative;
-  color: var(--blue);
-  display: inline-block;
-}
-.hero h1 svg {
-  position: absolute;
-  left: 0;
-  bottom: -0.17em;
-  width: 101%;
-  height: 0.235em;
-  transform: rotate(-1.5deg);
-  transform-origin: left;
-  animation: draw 0.65s 0.18s both;
-}
-@keyframes draw {
-  from {
-    transform: rotate(-1.5deg) scaleX(0);
-  }
+  color: var(--accent);
 }
 .intro p {
   max-width: 31em;
@@ -257,17 +240,8 @@ h3,
   width: 110%;
   max-width: none;
   margin: -6% 0 -6% -4%;
-  color: var(--blue);
+  color: var(--portrait);
   overflow: visible;
-}
-.orbits {
-  animation: orbit 24s ease-in-out infinite;
-  transform-origin: 300px 316px;
-}
-@keyframes orbit {
-  50% {
-    transform: rotate(26deg);
-  }
 }
 .metrics {
   background: var(--wash);
@@ -289,7 +263,7 @@ h3,
 .stat svg {
   width: clamp(28px, 2.5vw, 39px);
   height: auto;
-  color: var(--blue);
+  color: var(--accent);
 }
 .stat strong {
   font-size: clamp(2rem, 3.08vw, 2.8rem);
@@ -324,26 +298,16 @@ h3,
 }
 .project {
   position: relative;
-  border-radius: 22px;
+  border-radius: 15px;
   overflow: hidden;
   border: 1px solid var(--line);
   display: flex;
   flex-direction: column;
   transition: border-color 0.25s;
 }
-.art {
-  overflow: hidden;
-}
-.art img {
-  width: 100%;
-  transition: transform 0.45s;
-}
 .project:hover,
 .project:focus-within {
-  border-color: var(--blue);
-}
-.project:hover img {
-  transform: scale(1.045);
+  border-color: var(--accent);
 }
 .project .body {
   display: flex;
@@ -355,7 +319,7 @@ h3,
 .meta {
   font-size: 0.875rem;
   font-weight: 600;
-  color: var(--blue);
+  color: var(--accent);
   letter-spacing: 0.005em;
 }
 .meta span {
@@ -377,7 +341,7 @@ dialog h2 {
   gap: 8px;
   align-items: center;
   margin-top: auto;
-  color: var(--blue);
+  color: var(--accent);
   font-size: 0.96rem;
   font-weight: 650;
 }
@@ -401,7 +365,7 @@ dialog {
   color: var(--ink);
 }
 dialog::backdrop {
-  background: #08152cb0;
+  background: #071c14b0;
   backdrop-filter: blur(4px);
 }
 .dialog-body {
@@ -411,7 +375,7 @@ dialog p {
   margin-top: 18px;
 }
 .result {
-  border-left: 3px solid var(--blue);
+  border-left: 3px solid var(--accent);
   padding-left: 16px;
   font-weight: 600;
   color: var(--ink);
@@ -469,7 +433,7 @@ figure {
 }
 .skills svg {
   width: 19px;
-  color: var(--blue);
+  color: var(--accent);
 }
 .skills p {
   margin: 0 0 20px;
@@ -501,7 +465,7 @@ figure {
   left: -6px;
   width: 11px;
   height: 11px;
-  background: var(--blue);
+  background: var(--accent);
   border-radius: 50%;
   box-shadow: 0 0 0 5px var(--wash);
 }
@@ -528,13 +492,13 @@ figcaption span {
   font-size: 0.92rem;
 }
 .contact {
-  background: #2145d5;
+  background: #074a33;
   color: white;
   padding-block: clamp(70px, 7vw, 110px);
 }
 .contact .kicker,
 .contact p {
-  color: #edf1ff;
+  color: #e4f5ec;
 }
 .contact .title {
   font-size: clamp(3.4rem, 6vw, 6rem);
@@ -672,7 +636,7 @@ footer {
     padding: 16px 5% 24px;
     background: var(--paper);
     border-block: 1px solid var(--line);
-    box-shadow: 0 12px 18px #182a4912;
+    box-shadow: 0 12px 18px #162d2112;
   }
   nav.opened a {
     font-size: 1rem;

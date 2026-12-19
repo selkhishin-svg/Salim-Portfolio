@@ -214,16 +214,7 @@ export function Work() {
       <h2 className="title">How I create value.</h2>
       <div className="work-grid grid md:grid-cols-2">
         {projects.map((item, i) => (
-          <article key={item.title} className={"project project-" + i}>
-            <div className="art" aria-hidden="true">
-              <img
-                src={"/work-" + i + ".svg"}
-                alt=""
-                loading="lazy"
-                width="600"
-                height="208"
-              />
-            </div>
+          <article key={item.title} className="project">
             <div className="body">
               <div className="meta">
                 {item.org} <span>·</span> {item.role}

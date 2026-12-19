@@ -23,20 +23,7 @@ export function Hero() {
             <br />
             relationships that
             <br />
-            drive{" "}
-            <span>
-              revenue.
-              <svg
-                aria-hidden="true"
-                viewBox="0 0 320 23"
-                preserveAspectRatio="none"
-              >
-                <path
-                  d="M2 19C70 -1 238 -7 317 14Q321 16 316 17C211 5 99 9 4 22Q0 22 2 19"
-                  fill="currentColor"
-                />
-              </svg>
-            </span>
+            drive <span>revenue.</span>
           </h1>
           <p>
             I’m <strong>Salim El Khishin</strong>, a sales professional and UC
