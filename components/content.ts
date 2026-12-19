@@ -4,50 +4,63 @@ export const email = "salimelkhishin@gmail.com";
 export const resume = "/Salim-El-Khishin-Resume.pdf";
 export const projects = [
   {
-    title: "Door-to-door solar sales",
+    title: "Door-to-door solar prospecting",
     org: "Flex Power",
     role: "Outbound Sales Specialist",
     result:
-      "In 7 months, I generated over $825K in qualified pipeline through door-to-door prospecting.",
-    story:
-      "A day in the field could mean knocking on more than 90 doors. Before booking a solar appointment, I needed to understand what mattered to that homeowner and what might hold them back.",
-    action:
-      "I tracked follow-ups and shared each homeowner’s questions and priorities with the sales team before the appointment. We compared notes daily to refine our outreach.",
+      "In 7 months, the solar leads I sourced and qualified generated over $825K in qualified pipeline.",
+    points: [
+      "I knocked on 90+ doors a day in Pennsylvania and Maryland, starting conversations with homeowners unfamiliar with our offer.",
+      "I asked what would make solar worth considering, listened to concerns and booked appointments when there was a fit.",
+      "I tracked follow-ups and conversion rates, then compared notes with the sales team each day to adjust my pitch and territory plan.",
+    ],
+    takeaway:
+      "My job didn’t end when someone agreed to an appointment. I passed their questions along so the next conversation could pick up where we left off.",
   },
   {
-    title: "Coaching a new sales rep",
+    title: "Running Markstrat solo",
+    org: "UC San Diego",
+    role: "Project Lead · MGT 112",
+    result:
+      "I completed a four-person strategy simulation on my own and improved results by narrowing the target market.",
+    points: [
+      "When all three of my teammates dropped Professor Kristine Ehrich’s MGT 112 course, I took on the full final project in my senior year.",
+      "I made every decision on market entry, product design and R&D funding while maintaining straight A’s in my other classes.",
+      "My first strategy spread the marketing effort across too many audiences. I narrowed the target and matched the product features and messaging to that segment’s priorities.",
+    ],
+    takeaway:
+      "The hardest part of doing four people’s work was finding the time. Markstrat taught me where to spend it. I carry that lesson into sales by asking who has the strongest reason to buy and why.",
+  },
+  {
+    title: "Recruiting and coaching a sales rep",
     org: "Flex Power",
     role: "Recruiter & Trainer",
     result:
-      "In 1.5 months, a rep I recruited and trained generated over $300K in qualified pipeline.",
-    story:
-      "Recruiting gave me a different problem to solve. I knew how to start a conversation at a stranger’s door. Now I had to explain how I did it to someone else.",
-    action:
-      "Coaching made me pay closer attention to the choices behind a good conversation. Which question gets someone talking? When is there enough interest to book an appointment? Those are the parts of sales I want to keep teaching.",
+      "A rep I recruited and trained generated over $300K in qualified pipeline in 1.5 months.",
+    points: [
+      "I identified and recruited a new rep to join me in door-to-door solar sales.",
+      "I drew on my own experience in the field to explain how to start a cold conversation and uncover a homeowner’s priorities.",
+      "I helped him work through the same decisions I faced at the door, from handling objections to knowing when to ask for an appointment.",
+    ],
+    takeaway:
+      "I was used to measuring my own results. Seeing someone I trained build his own pipeline made me want to lead a sales team.",
   },
   {
-    title: "Markstrat market strategy",
-    org: "UC San Diego",
-    role: "Solo Markstrat Strategist",
-    result:
-      "I completed the four-person simulation alone and improved performance by tailoring the product to a narrower customer segment.",
-    story:
-      "When my three teammates dropped our senior-year MGT 112 course with Kristine Ehrich, I took over the whole Markstrat simulation. I had to make decisions about market entry, product design, R&D funding and positioning while keeping up with my other classes.",
-    action:
-      "I tried to reach too many customers at first. Results improved as I concentrated the budget and tailored the product to the people most likely to value it. I still think about that lesson when deciding which prospects deserve another call.",
-  },
-  {
-    title: "Competitive market research",
+    title: "Competitive market analysis",
     org: "UC San Diego",
     role: "Student Analyst & Project Lead",
     result:
-      "I analyzed more than 100 companies across my business coursework and presented findings and recommendations to classmates.",
-    story:
-      "Across strategy, consulting and market analysis projects, I studied which customers different businesses served and how they positioned themselves against competitors.",
-    action:
-      "On team projects, I kept track of assignments and deadlines so we had time to compare findings before presenting. The most useful question at that stage was simple. What decision would our research change?",
+      "I turned research on more than 100 companies into recommendations for strategy, consulting and market analysis projects.",
+    points: [
+      "I compared the customers each business served, the products it offered and how it positioned itself against competitors.",
+      "On projects I led, I tracked assignments and deadlines so the team could compare findings before the presentation.",
+      "I presented our recommendations to classmates and explained which findings supported each decision.",
+    ],
+    takeaway:
+      "The question I ask before presenting a finding is “What would we do differently if we knew this?”",
   },
 ];
+
 export const timeline = [
   [
     "Growing up",

@@ -363,7 +363,7 @@ body:has(dialog[open]) {
 dialog {
   margin: auto;
   max-height: 88svh;
-  width: min(92%, 620px);
+  width: min(92%, 680px);
   border-radius: 20px;
   background: var(--paper);
   color: var(--ink);
@@ -373,7 +373,7 @@ dialog::backdrop {
   backdrop-filter: blur(4px);
 }
 .dialog-body {
-  padding: clamp(24px, 4vw, 50px);
+  padding: clamp(22px, 3vw, 40px);
 }
 dialog p {
   margin-top: 18px;
@@ -383,6 +383,28 @@ dialog p {
   padding-left: 16px;
   font-weight: 600;
   color: var(--ink);
+}
+.case-points {
+  list-style: disc;
+  margin: 22px 0;
+  padding-left: 1.25rem;
+  color: var(--copy);
+  line-height: 1.6;
+}
+.case-points li {
+  padding-left: 0.35rem;
+}
+.case-points li + li {
+  margin-top: 12px;
+}
+.case-points li::marker {
+  color: var(--accent);
+}
+.takeaway {
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+  color: var(--ink);
+  line-height: 1.6;
 }
 .about {
   background: var(--wash);

@@ -229,6 +229,7 @@ export function Work() {
                 onClick={() => {
                   setChoice(i);
                   dialog.current?.showModal();
+                  dialog.current?.scrollTo(0, 0);
                 }}
               >
                 Read case study <Plus size={17} />
@@ -257,9 +258,13 @@ export function Work() {
           </div>
           <h2 id="case-title">{project.title}</h2>
           <strong>{project.role}</strong>
-          <p>{project.story}</p>
-          <p>{project.action}</p>
           <p className="result">{project.result}</p>
+          <ul className="case-points">
+            {project.points.map((point) => (
+              <li key={point}>{point}</li>
+            ))}
+          </ul>
+          <p className="takeaway">{project.takeaway}</p>
         </div>
       </dialog>
     </section>
