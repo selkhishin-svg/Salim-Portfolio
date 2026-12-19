@@ -8,18 +8,18 @@ export const projects = [
     org: "Flex Power",
     role: "Outbound Sales Specialist",
     result:
-      "In 7 months, the leads I sourced and qualified generated over $825K in closed revenue.",
+      "In 7 months, I generated over $825K in qualified pipeline through door-to-door prospecting.",
     story:
       "A day in the field could mean knocking on more than 90 doors. Before booking a solar appointment, I needed to understand what mattered to that homeowner and what might hold them back.",
     action:
-      "I tracked follow-ups, passed the homeowner’s questions and priorities to the closer, and compared notes with the team each day. The leads I sourced averaged three to four closed deals a month.",
+      "I tracked follow-ups and shared each homeowner’s questions and priorities with the sales team before the appointment. We compared notes daily to refine our outreach.",
   },
   {
     title: "Coaching a new sales rep",
     org: "Flex Power",
     role: "Recruiter & Trainer",
     result:
-      "In 1.5 months, a rep I recruited and trained generated over $300K in closed revenue.",
+      "In 1.5 months, a rep I recruited and trained generated over $300K in qualified pipeline.",
     story:
       "Recruiting gave me a different problem to solve. I knew how to start a conversation at a stranger’s door. Now I had to explain how I did it to someone else.",
     action:
@@ -72,7 +72,7 @@ export const timeline = [
   [
     "May – Nov 2026",
     "Outbound Sales Specialist · Flex Power",
-    "Representing Momentum Solar in Pennsylvania and Maryland, I qualified homeowners, managed follow-ups and worked with closers on territory strategy. I also recruited and trained a new rep.",
+    "Representing Momentum Solar in Pennsylvania and Maryland, I qualified homeowners, managed follow-ups and worked with the sales team on territory strategy. I also recruited and trained a new rep.",
   ],
   [
     "Next",
