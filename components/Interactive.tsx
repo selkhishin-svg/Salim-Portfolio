@@ -131,6 +131,7 @@ const stats = [
     suffix: "K+",
     label: "Qualified pipeline generated",
     detail: "From leads I sourced and qualified",
+    timeframe: "In 7 months",
   },
   {
     icon: Users,
@@ -139,6 +140,7 @@ const stats = [
     suffix: "K+",
     label: "Qualified pipeline generated",
     detail: "By a rep I recruited and trained",
+    timeframe: "In 1.5 months",
   },
   {
     icon: ChartNoAxesCombined,
@@ -183,7 +185,7 @@ export function Metrics() {
   return (
     <section className="metrics" aria-label="Results that matter">
       <div className="wrap grid grid-cols-2 lg:grid-cols-4">
-        {stats.map(({ icon: Icon, value, prefix, suffix, label, detail }) => (
+        {stats.map(({ icon: Icon, value, prefix, suffix, label, detail, timeframe }) => (
           <div key={value} className="stat">
             <div className="flex items-center stat-top">
               <Icon strokeWidth={1.8} aria-hidden />
@@ -197,6 +199,7 @@ export function Metrics() {
             </div>
             <h2>{label}</h2>
             <p>{detail}</p>
+            {timeframe && <p className="timeframe">{timeframe}</p>}
           </div>
         ))}
       </div>

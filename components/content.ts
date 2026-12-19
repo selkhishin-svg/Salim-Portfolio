@@ -8,7 +8,7 @@ export const projects = [
     org: "Flex Power",
     role: "Outbound Sales Specialist",
     result:
-      "The leads I sourced and qualified led to over $825K in closed sales in about six and a half months.",
+      "In 7 months, I sourced and qualified leads that resulted in over $825K in closed sales.",
     story:
       "A day in the field could mean knocking on more than 90 doors. Before booking a solar appointment, I needed to understand what mattered to that homeowner and what might hold them back.",
     action:
@@ -19,7 +19,7 @@ export const projects = [
     org: "Flex Power",
     role: "Recruiter & Trainer",
     result:
-      "A rep I recruited and trained generated over $300K in qualified pipeline in about six weeks.",
+      "A rep I recruited and trained generated over $300K in qualified pipeline in 1.5 months.",
     story:
       "Recruiting gave me a different problem to solve. I knew how to start a conversation at a stranger’s door. Now I had to explain how I did it to someone else.",
     action:

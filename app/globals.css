@@ -283,6 +283,10 @@ h3,
   margin-top: 5px;
   letter-spacing: -0.015em;
 }
+.stat .timeframe {
+  color: var(--accent);
+  font-weight: 650;
+}
 .block-section {
   padding-block: clamp(74px, 7.65vw, 120px);
 }
